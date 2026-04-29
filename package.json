@@ -1,0 +1,17 @@
+{
+  "name": "data-app-direct-access-js",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@keboola/query-service": "^0.1.4",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
